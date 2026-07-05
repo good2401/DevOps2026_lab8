@@ -1,0 +1,10 @@
+labels:
+- includeSelectors: true
+  pairs:
+    app: 'devops-cource-2026'
+
+resources:
+- flask-service.yml
+- flask.yml
+- redis-service.yml
+- redis.yml
